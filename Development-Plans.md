@@ -70,7 +70,24 @@
 
 ## tenmat ##
 
-TBD
+| Status | Matlab | `pyttb` name | `pyttb` type | Description | Notes |
+| ------ | ------ | ------------ | ------------ | ----------- | ----- |
+|  |  `ctranspose` |  `ctranspose`  | method   | Complex conjugate transpose for tenmat |  |
+|  |  `disp`       |  `__str__`     | method   | Command window display of a matricized tensor (tenmat) |  |
+|  |  `display`    |  `__repr__`    | method   | Command window display of a tenmat |  |
+|  |  `double`     |  `double`      | method   | Convert tenmat to double array |  |
+|  |  `end`        |  `end`         | method   | Last index of indexing expression for tenmat |  |
+|  |  `minus`      |  `__sub__`     | method   | Binary subtraction (-) for tenmat |  |
+|  |  `mtimes`     |  `__rmul__`    | method   | Multiplies two tenmat objects |  |
+|  |  `norm`       |  `norm`        | method   | Frobenius norm of a tenmat |  |
+|  |  `plus`       |   `__add__`    | method   | Binary addition (+) for tenmat |  | 
+|  |  `size`       |  `shape`       | property | Size of tenmat |  |
+|  |  `subsasgn`   |  `__setitem__` | method   | Subscripted assignment for tenmat |  |  
+|  |  `subsref`    |  `__getitem__` | method   | Subscripted reference for tenmat |  |
+|  |  `tenmat`     |  `tenmat`      | method   | Create a matricized tensor |  |
+|  |  `tsize`      |  `tsize`       | property | Tensor size of tenmat |  |
+|  |  `uminus`     |  `__neg__`     | method   | Unary minus (-) for tenmat |  |
+|  |  `uplus`      |  `__pos__`     | method   | Unary plus (+) for tenmat |  |
 
 ## ttensor ##
 
