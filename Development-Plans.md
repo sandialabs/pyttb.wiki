@@ -51,7 +51,7 @@
 | Done    |`rdivide`     | `__rtruediv__` | method   | Right array divide for tensors | |
 | Done    |`reshape`     | `reshape`      | method   | Change tensor size | |
 |         |`scale`       | `scale`        | method   | Scale along specified dimensions of tensor | |
-| Done    |`size`        | `shape`        | property | Tensor dimensions. [__shape__, property] | Following `numpy` naming convention |
+| Done    |`size`        | `shape`        | property | Tensor dimensions | Following `numpy` naming convention |
 | Done    |`squeeze`     | `squeeze`      | method   | Remove singleton dimensions from a tensor | |
 | Done    |`subsasgn`    | `__setitem__`  | method   | Subscripted assignment for a tensor | |
 | Done    |`subsref`     | `__getitem__`  | method   | Subscripted reference for tensors | |
@@ -81,11 +81,11 @@
 |  |  `mtimes`     |  `__rmul__`    | method   | Multiplies two tenmat objects |  |
 |  |  `norm`       |  `norm`        | method   | Frobenius norm of a tenmat |  |
 |  |  `plus`       |   `__add__`    | method   | Binary addition (+) for tenmat |  | 
-|  |  `size`       |  `shape`       | property | Size of tenmat |  |
+|  |  `size`       |  `shape`       | property | Size of tenmat | Following `numpy` naming convention |
 |  |  `subsasgn`   |  `__setitem__` | method   | Subscripted assignment for tenmat |  |  
 |  |  `subsref`    |  `__getitem__` | method   | Subscripted reference for tenmat |  |
 |  |  `tenmat`     |  `tenmat`      | method   | Create a matricized tensor |  |
-|  |  `tsize`      |  `tsize`       | property | Tensor size of tenmat |  |
+|  |  `tsize`      |  `tshape`      | property | Tensor size of tenmat | Following `numpy` naming convention |
 |  |  `uminus`     |  `__neg__`     | method   | Unary minus (-) for tenmat |  |
 |  |  `uplus`      |  `__pos__`     | method   | Unary plus (+) for tenmat |  |
 
