@@ -1,6 +1,14 @@
-# `pyttb` Development Plans
+## ktensor ##
 
-### Tensor ###
+| Status | Matlab | `pyttb` name | `pyttb` type | Description | Notes |
+| ------ | ------ | ------------ | ------------ | ----------- | ----- |
+
+## sptensor ##
+
+| Status | Matlab | `pyttb` name | `pyttb` type | Description | Notes |
+| ------ | ------ | ------------ | ------------ | ----------- | ----- |
+
+## tensor ##
 
 | Status | Matlab | `pyttb` name | `pyttb` type | Description | Notes |
 | ------ | ------ | ------------ | ------------ | ----------- | ----- |
@@ -59,4 +67,24 @@
 | Done    |`uminus`      | `__neg__`      | method   | Unary minus (-) for tensors | |
 | Done    |`uplus`       | `__pos__`      | method   | Unary plus (+) for tensors | | 
 | Done    |`xor`         | `logical_xor`  | method   | Logical EXCLUSIVE OR for tensors | |
+
+## tenmat ##
+
+TBD
+
+## ttensor ##
+
+TBD
+
+## sumtensor ##
+
+TBD
+
+## symtensor ##
+
+TBD
+
+## symktensor ##
+
+TBD
 
