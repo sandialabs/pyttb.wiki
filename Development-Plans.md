@@ -57,7 +57,7 @@
 | Done    |`subsref`     | `__getitem__`  | method   | Subscripted reference for tensors | |
 | Done    |`symmetrize`  | `symmetrize`   | method   | Symmetrize a tensor X in specified modes | |
 | Done    |`tenfun`      | `tt_tenfun`    | method   | Apply a function to each element in a tensor | in `pyttb_utils` |
-| Done    |`tensor`      | <ol><li>`from_data`</li><li>`from_tensor_type`</li><li>`from_function`</li></ol> | method   | <ol><li>Create from: `np.array` and `shape`</li><li>Create from other `pyttb` tensor type: `tensor`, `ktensor`, `ttensor`, `sptensor`, `sumtensor`, `symtensor`, `symktensor`, `tenmat`</li><li>Create from: function handle and `shape`</li></ol> | |
+| Done    |`tensor`      | <ol><li>`from_data`</li><li>`from_tensor_type`</li><li>`from_function`</li></ol> | method   | <ol><li>Create from: `np.ndarray` and `shape`</li><li>Create from other `pyttb` tensor type: `tensor`, `ktensor`, `ttensor`, `sptensor`, `sumtensor`, `symtensor`, `symktensor`, `tenmat`</li><li>Create from: function handle and `shape`</li></ol> | |
 | Done    |`times`       | `__mul__`      | method   | Array multiplication for tensors | |
 | Removed |`transpose`   | N/A            | N/A      | not defined on tensors | removed | |
 |         |`ttm`         | `ttm`          | method   | Tensor times matrix | |
@@ -85,7 +85,7 @@
 | Done    |  `size`       |  `shape`       | property | Size of tenmat | Following `numpy` naming convention |
 |         |  `subsasgn`   |  `__setitem__` | method   | Subscripted assignment for tenmat |  |  
 | Done    |  `subsref`    |  `__getitem__` | method   | Subscripted reference for tenmat |  |
-| Done    |  `tenmat`     |  <ol><li>`from_data`</li><li>`from_tensor_type`</li></ol> | method   | <ol><li>Create from: `np.array`</li><li>Create from other `pyttb` tensor type: `tensor`, `ktensor`, `ttensor`, `sptensor`, `sumtensor`, `symtensor`, `symktensor`, `tenmat`</li></ol> |  |
+| Done    |  `tenmat`     |  <ol><li>`from_data`</li><li>`from_tensor_type`</li></ol> | method   | <ol><li>Create from: `np.ndarray`</li><li>Create from other `pyttb` tensor type: `tensor`, `ktensor`, `ttensor`, `sptensor`, `sumtensor`, `symtensor`, `symktensor`, `tenmat`</li></ol> |  |
 | Done    |  `tsize`      |  `tshape`      | property | Tensor size of tenmat | Following `numpy` naming convention |
 | Done    |  `uminus`     |  `__neg__`     | method   | Unary minus (-) for tenmat |  |
 | Done    |  `uplus`      |  `__pos__`     | method   | Unary plus (+) for tenmat |  |
