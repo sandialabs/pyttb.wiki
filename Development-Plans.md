@@ -83,7 +83,7 @@
 | Done    |  `norm`       |  `norm`        | method   | Frobenius norm of a tenmat |  |
 | Done    |  `plus`       |   `__add__`    | method   | Binary addition (+) for tenmat |  | 
 | Done    |  `size`       |  `shape`       | property | Size of tenmat | Following `numpy` naming convention |
-|         |  `subsasgn`   |  `__setitem__` | method   | Subscripted assignment for tenmat |  |  
+| Done    |  `subsasgn`   |  `__setitem__` | method   | Subscripted assignment for tenmat |  |  
 | Done    |  `subsref`    |  `__getitem__` | method   | Subscripted reference for tenmat |  |
 | Done    |  `tenmat`     |  <ol><li>`from_data`</li><li>`from_tensor_type`</li></ol> | method   | <ol><li>Create from: `np.ndarray`</li><li>Create from other `pyttb` tensor type: `tensor`, `ktensor`, `ttensor`, `sptensor`, `sumtensor`, `symtensor`, `symktensor`, `tenmat`</li></ol> |  |
 | Done    |  `tsize`      |  `tshape`      | property | Tensor size of tenmat | Following `numpy` naming convention |
